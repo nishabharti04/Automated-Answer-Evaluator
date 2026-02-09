@@ -1,4 +1,4 @@
-# Automated-Answer-Evaluator
+# Answer Evaluator
 
 This project is a web-based AI application for automatically evaluating student answer sheets. It allows students to upload scanned images of handwritten answers and provides automated scoring based on similarity to ideal answers.
 
